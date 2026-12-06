@@ -30,5 +30,17 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/monica",
+      "destination": "/steven/",
+      "permanent": true
+    },
+    {
+      "source": "/monica/",
+      "destination": "/steven/",
+      "permanent": true
+    }
   ]
 }

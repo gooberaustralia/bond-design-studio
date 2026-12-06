@@ -32,21 +32,6 @@
       "to": "/contact/"
     },
     {
-      "anchor": "Monica",
-      "from": "/",
-      "to": "/monica"
-    },
-    {
-      "anchor": "Monica",
-      "from": "/",
-      "to": "/monica"
-    },
-    {
-      "anchor": "Monica",
-      "from": "/",
-      "to": "/monica"
-    },
-    {
       "anchor": "Privacy policy",
       "from": "/",
       "to": "/privacy/"
@@ -112,6 +97,21 @@
       "to": "/services/renovations-extensions"
     },
     {
+      "anchor": "Steven",
+      "from": "/",
+      "to": "/steven"
+    },
+    {
+      "anchor": "Steven",
+      "from": "/",
+      "to": "/steven"
+    },
+    {
+      "anchor": "Steven",
+      "from": "/",
+      "to": "/steven"
+    },
+    {
       "anchor": "",
       "from": "/contact/",
       "to": "/"
@@ -135,21 +135,6 @@
       "anchor": "Enquire",
       "from": "/contact/",
       "to": "/contact"
-    },
-    {
-      "anchor": "Monica",
-      "from": "/contact/",
-      "to": "/monica"
-    },
-    {
-      "anchor": "Monica",
-      "from": "/contact/",
-      "to": "/monica"
-    },
-    {
-      "anchor": "Monica",
-      "from": "/contact/",
-      "to": "/monica"
     },
     {
       "anchor": "Privacy policy",
@@ -197,94 +182,19 @@
       "to": "/services/renovations-extensions"
     },
     {
-      "anchor": "",
-      "from": "/monica/",
-      "to": "/"
+      "anchor": "Steven",
+      "from": "/contact/",
+      "to": "/steven"
     },
     {
-      "anchor": "",
-      "from": "/monica/",
-      "to": "/"
+      "anchor": "Steven",
+      "from": "/contact/",
+      "to": "/steven"
     },
     {
-      "anchor": "Contact",
-      "from": "/monica/",
-      "to": "/contact"
-    },
-    {
-      "anchor": "Contact",
-      "from": "/monica/",
-      "to": "/contact"
-    },
-    {
-      "anchor": "Enquire",
-      "from": "/monica/",
-      "to": "/contact"
-    },
-    {
-      "anchor": "Book a free consultation",
-      "from": "/monica/",
-      "to": "/contact/"
-    },
-    {
-      "anchor": "Monica",
-      "from": "/monica/",
-      "to": "/monica"
-    },
-    {
-      "anchor": "Monica",
-      "from": "/monica/",
-      "to": "/monica"
-    },
-    {
-      "anchor": "Monica",
-      "from": "/monica/",
-      "to": "/monica"
-    },
-    {
-      "anchor": "Privacy policy",
-      "from": "/monica/",
-      "to": "/privacy/"
-    },
-    {
-      "anchor": "Process",
-      "from": "/monica/",
-      "to": "/process"
-    },
-    {
-      "anchor": "Process",
-      "from": "/monica/",
-      "to": "/process"
-    },
-    {
-      "anchor": "Process",
-      "from": "/monica/",
-      "to": "/process"
-    },
-    {
-      "anchor": "Services",
-      "from": "/monica/",
-      "to": "/services"
-    },
-    {
-      "anchor": "Services",
-      "from": "/monica/",
-      "to": "/services"
-    },
-    {
-      "anchor": "Knockdown rebuild",
-      "from": "/monica/",
-      "to": "/services/knockdown-rebuild"
-    },
-    {
-      "anchor": "New homes",
-      "from": "/monica/",
-      "to": "/services/new-homes"
-    },
-    {
-      "anchor": "Renovations and extensions",
-      "from": "/monica/",
-      "to": "/services/renovations-extensions"
+      "anchor": "Steven",
+      "from": "/contact/",
+      "to": "/steven"
     },
     {
       "anchor": "",
@@ -310,21 +220,6 @@
       "anchor": "Enquire",
       "from": "/privacy/",
       "to": "/contact"
-    },
-    {
-      "anchor": "Monica",
-      "from": "/privacy/",
-      "to": "/monica"
-    },
-    {
-      "anchor": "Monica",
-      "from": "/privacy/",
-      "to": "/monica"
-    },
-    {
-      "anchor": "Monica",
-      "from": "/privacy/",
-      "to": "/monica"
     },
     {
       "anchor": "Privacy policy",
@@ -370,6 +265,21 @@
       "anchor": "Renovations and extensions",
       "from": "/privacy/",
       "to": "/services/renovations-extensions"
+    },
+    {
+      "anchor": "Steven",
+      "from": "/privacy/",
+      "to": "/steven"
+    },
+    {
+      "anchor": "Steven",
+      "from": "/privacy/",
+      "to": "/steven"
+    },
+    {
+      "anchor": "Steven",
+      "from": "/privacy/",
+      "to": "/steven"
     },
     {
       "anchor": "",
@@ -402,21 +312,6 @@
       "to": "/contact/"
     },
     {
-      "anchor": "Monica",
-      "from": "/process/",
-      "to": "/monica"
-    },
-    {
-      "anchor": "Monica",
-      "from": "/process/",
-      "to": "/monica"
-    },
-    {
-      "anchor": "Monica",
-      "from": "/process/",
-      "to": "/monica"
-    },
-    {
       "anchor": "Privacy policy",
       "from": "/process/",
       "to": "/privacy/"
@@ -460,6 +355,21 @@
       "anchor": "Renovations and extensions",
       "from": "/process/",
       "to": "/services/renovations-extensions"
+    },
+    {
+      "anchor": "Steven",
+      "from": "/process/",
+      "to": "/steven"
+    },
+    {
+      "anchor": "Steven",
+      "from": "/process/",
+      "to": "/steven"
+    },
+    {
+      "anchor": "Steven",
+      "from": "/process/",
+      "to": "/steven"
     },
     {
       "anchor": "",
@@ -495,21 +405,6 @@
       "anchor": "Book a free consultation",
       "from": "/services/",
       "to": "/contact/"
-    },
-    {
-      "anchor": "Monica",
-      "from": "/services/",
-      "to": "/monica"
-    },
-    {
-      "anchor": "Monica",
-      "from": "/services/",
-      "to": "/monica"
-    },
-    {
-      "anchor": "Monica",
-      "from": "/services/",
-      "to": "/monica"
     },
     {
       "anchor": "Privacy policy",
@@ -577,6 +472,21 @@
       "to": "/services/renovations-extensions"
     },
     {
+      "anchor": "Steven",
+      "from": "/services/",
+      "to": "/steven"
+    },
+    {
+      "anchor": "Steven",
+      "from": "/services/",
+      "to": "/steven"
+    },
+    {
+      "anchor": "Steven",
+      "from": "/services/",
+      "to": "/steven"
+    },
+    {
       "anchor": "",
       "from": "/services/knockdown-rebuild/",
       "to": "/"
@@ -615,21 +525,6 @@
       "anchor": "Book a free consultation",
       "from": "/services/knockdown-rebuild/",
       "to": "/contact/"
-    },
-    {
-      "anchor": "Monica",
-      "from": "/services/knockdown-rebuild/",
-      "to": "/monica"
-    },
-    {
-      "anchor": "Monica",
-      "from": "/services/knockdown-rebuild/",
-      "to": "/monica"
-    },
-    {
-      "anchor": "Monica",
-      "from": "/services/knockdown-rebuild/",
-      "to": "/monica"
     },
     {
       "anchor": "Privacy policy",
@@ -692,6 +587,21 @@
       "to": "/services/renovations-extensions"
     },
     {
+      "anchor": "Steven",
+      "from": "/services/knockdown-rebuild/",
+      "to": "/steven"
+    },
+    {
+      "anchor": "Steven",
+      "from": "/services/knockdown-rebuild/",
+      "to": "/steven"
+    },
+    {
+      "anchor": "Steven",
+      "from": "/services/knockdown-rebuild/",
+      "to": "/steven"
+    },
+    {
       "anchor": "",
       "from": "/services/new-homes/",
       "to": "/"
@@ -730,21 +640,6 @@
       "anchor": "Book a free consultation",
       "from": "/services/new-homes/",
       "to": "/contact/"
-    },
-    {
-      "anchor": "Monica",
-      "from": "/services/new-homes/",
-      "to": "/monica"
-    },
-    {
-      "anchor": "Monica",
-      "from": "/services/new-homes/",
-      "to": "/monica"
-    },
-    {
-      "anchor": "Monica",
-      "from": "/services/new-homes/",
-      "to": "/monica"
     },
     {
       "anchor": "Privacy policy",
@@ -802,6 +697,21 @@
       "to": "/services/renovations-extensions"
     },
     {
+      "anchor": "Steven",
+      "from": "/services/new-homes/",
+      "to": "/steven"
+    },
+    {
+      "anchor": "Steven",
+      "from": "/services/new-homes/",
+      "to": "/steven"
+    },
+    {
+      "anchor": "Steven",
+      "from": "/services/new-homes/",
+      "to": "/steven"
+    },
+    {
       "anchor": "",
       "from": "/services/renovations-extensions/",
       "to": "/"
@@ -840,21 +750,6 @@
       "anchor": "Book a free consultation",
       "from": "/services/renovations-extensions/",
       "to": "/contact/"
-    },
-    {
-      "anchor": "Monica",
-      "from": "/services/renovations-extensions/",
-      "to": "/monica"
-    },
-    {
-      "anchor": "Monica",
-      "from": "/services/renovations-extensions/",
-      "to": "/monica"
-    },
-    {
-      "anchor": "Monica",
-      "from": "/services/renovations-extensions/",
-      "to": "/monica"
     },
     {
       "anchor": "Privacy policy",
@@ -917,6 +812,111 @@
       "to": "/services/renovations-extensions"
     },
     {
+      "anchor": "Steven",
+      "from": "/services/renovations-extensions/",
+      "to": "/steven"
+    },
+    {
+      "anchor": "Steven",
+      "from": "/services/renovations-extensions/",
+      "to": "/steven"
+    },
+    {
+      "anchor": "Steven",
+      "from": "/services/renovations-extensions/",
+      "to": "/steven"
+    },
+    {
+      "anchor": "",
+      "from": "/steven/",
+      "to": "/"
+    },
+    {
+      "anchor": "",
+      "from": "/steven/",
+      "to": "/"
+    },
+    {
+      "anchor": "Contact",
+      "from": "/steven/",
+      "to": "/contact"
+    },
+    {
+      "anchor": "Contact",
+      "from": "/steven/",
+      "to": "/contact"
+    },
+    {
+      "anchor": "Enquire",
+      "from": "/steven/",
+      "to": "/contact"
+    },
+    {
+      "anchor": "Book a free consultation",
+      "from": "/steven/",
+      "to": "/contact/"
+    },
+    {
+      "anchor": "Privacy policy",
+      "from": "/steven/",
+      "to": "/privacy/"
+    },
+    {
+      "anchor": "Process",
+      "from": "/steven/",
+      "to": "/process"
+    },
+    {
+      "anchor": "Process",
+      "from": "/steven/",
+      "to": "/process"
+    },
+    {
+      "anchor": "Process",
+      "from": "/steven/",
+      "to": "/process"
+    },
+    {
+      "anchor": "Services",
+      "from": "/steven/",
+      "to": "/services"
+    },
+    {
+      "anchor": "Services",
+      "from": "/steven/",
+      "to": "/services"
+    },
+    {
+      "anchor": "Knockdown rebuild",
+      "from": "/steven/",
+      "to": "/services/knockdown-rebuild"
+    },
+    {
+      "anchor": "New homes",
+      "from": "/steven/",
+      "to": "/services/new-homes"
+    },
+    {
+      "anchor": "Renovations and extensions",
+      "from": "/steven/",
+      "to": "/services/renovations-extensions"
+    },
+    {
+      "anchor": "Steven",
+      "from": "/steven/",
+      "to": "/steven"
+    },
+    {
+      "anchor": "Steven",
+      "from": "/steven/",
+      "to": "/steven"
+    },
+    {
+      "anchor": "Steven",
+      "from": "/steven/",
+      "to": "/steven"
+    },
+    {
       "anchor": "",
       "from": "/thank-you/",
       "to": "/"
@@ -940,21 +940,6 @@
       "anchor": "Enquire",
       "from": "/thank-you/",
       "to": "/contact"
-    },
-    {
-      "anchor": "Monica",
-      "from": "/thank-you/",
-      "to": "/monica"
-    },
-    {
-      "anchor": "Monica",
-      "from": "/thank-you/",
-      "to": "/monica"
-    },
-    {
-      "anchor": "Monica",
-      "from": "/thank-you/",
-      "to": "/monica"
     },
     {
       "anchor": "Privacy policy",
@@ -1010,6 +995,21 @@
       "anchor": "Renovations and extensions",
       "from": "/thank-you/",
       "to": "/services/renovations-extensions"
+    },
+    {
+      "anchor": "Steven",
+      "from": "/thank-you/",
+      "to": "/steven"
+    },
+    {
+      "anchor": "Steven",
+      "from": "/thank-you/",
+      "to": "/steven"
+    },
+    {
+      "anchor": "Steven",
+      "from": "/thank-you/",
+      "to": "/steven"
     }
   ],
   "generated_by": "siteState",

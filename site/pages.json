@@ -11,20 +11,12 @@
       "title": "Contact | Bond Design Studio, Sydney"
     },
     {
-      "description": "A boutique Sydney residential design studio. Bespoke homes, knockdown rebuilds, renovations and extensions, led by designer Monica Vogel.",
+      "description": "A boutique Sydney residential design studio. Bespoke homes, knockdown rebuilds, renovations and extensions, led by principal Steven Mittelman.",
       "is_draft": false,
       "path": "pages/index.html",
       "primary_keyword": "residential design studio sydney",
       "slug": "/",
       "title": "Bond Design Studio | Residential Design Studio, Sydney"
-    },
-    {
-      "description": "Monica Vogel is an experienced Sydney residential designer, previously with Luigi Rosselli Architects and Stafford Architecture. She leads every Bond project.",
-      "is_draft": false,
-      "path": "pages/monica.html",
-      "primary_keyword": "monica vogel designer",
-      "slug": "/monica/",
-      "title": "Monica Vogel, Lead Designer | Bond Design Studio"
     },
     {
       "description": "How Bond Design Studio collects, uses, stores and shares personal information from enquiries, lead forms and website visits, and how to contact us about it.",
@@ -73,6 +65,14 @@
       "primary_keyword": "house renovation sydney",
       "slug": "/services/renovations-extensions/",
       "title": "Renovation and Extension Design, Sydney | Bond Design Studio"
+    },
+    {
+      "description": "Steven Mittelman is the principal of Bond Design Studio, with over 20 years in residential design across France and Australia, from feasibility through to completion.",
+      "is_draft": false,
+      "path": "pages/steven.html",
+      "primary_keyword": "steven mittelman",
+      "slug": "/steven/",
+      "title": "Steven Mittelman, Principal | Bond Design Studio"
     },
     {
       "description": "Your enquiry has been received by Bond Design Studio.",
