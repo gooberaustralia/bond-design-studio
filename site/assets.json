@@ -37,19 +37,12 @@
       "path": "/assets/images/icon-512.webp",
       "size_kb": 3,
       "used_on": []
-    },
-    {
-      "format": "webp",
-      "path": "/assets/images/Monica Vogel Image.webp",
-      "size_kb": 37,
-      "used_on": []
     }
   ],
   "missing_alt": [],
   "oversize": [],
   "unused": [
     "/assets/images/.DS_Store",
-    "/assets/images/Monica Vogel Image.webp",
     "/assets/images/apple-touch-icon.webp",
     "/assets/images/favicon.ico",
     "/assets/images/favicon.webp",
